@@ -1,1 +1,9 @@
-Welcome to the IIoT wiki!
+# Home
+
+
+## Ziel
+
+
+## Zusammenarbeit
+
+Die Kommunikation findet über das gemeinsam genutzte Repository statt.
